@@ -1,0 +1,2 @@
+Day 1: Learned GitHub, Codespaces and basic Linux commands.
+Goal: Become an AIOps & Cloud Architect.
